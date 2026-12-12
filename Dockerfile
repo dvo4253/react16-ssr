@@ -1,4 +1,4 @@
-FROM node:12.16.3
+FROM node:26.15.0
 
 COPY . /app
 
